@@ -162,7 +162,7 @@ If you wish to use this code for commercial purposes, please contact the author 
 
 **Contact**: 
 - Seung Woo Sun: sunsunsw@chungbuk.ac.kr
-- Jung Hoon Noh: jh.noh@chungbuk.ac.kr (Corresponding author)
+- Jung Hoon Noh: jh.noh@chungbuk.ac.kr
 - Tel: +82-43-261-3157
 
 ## Citation
